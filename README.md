@@ -47,6 +47,7 @@
 |:--|:--|:--:|
 | [**Sinjo**](https://github.com/axioe/Sinjo) | 신조어·밈을 표준어와 문화적 맥락으로 풀어주는 AI 번역 서비스 | 4인 · 팀장 |
 | [**MealFit**](https://github.com/axioe/MealFit) | 식단과 운동을 함께 추천·기록하는 건강 관리 서비스 | 6인 · PL |
+| [**MEALFIT_DL_LLM**](https://github.com/axioe/MEALFIT_DL_LLM) | MealFit 심화 단계: 자체 LLM·RAG, 사진·영수증 인식, 자세 판별을 더한 식단·운동 서비스 | 6인 · PL |
 | [**My Maplestory**](https://github.com/axioe/mymaplestory) | 캐릭터 정보와 보스 일정·수익을 관리하는 웹 서비스 | 1인 |
 
 <br>
