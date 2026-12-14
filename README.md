@@ -4,7 +4,7 @@
 
 <img src="assets/profile/values-head.png" width="100%" alt="핵심 가치">
 
-<a href="https://github.com/axioe/Sinjo"><img src="assets/profile/value-sinjo.png" width="33%" alt="01 실행해서 확인합니다(Sinjo): 요구사항별 실행 테스트를 도입해, 실행 검증 항목을 8건에서 34건으로 늘렸습니다"></a><a href="https://github.com/axioe/MealFit"><img src="assets/profile/value-mealfit.png" width="33%" alt="02 CI/CD로 배포 전에 막습니다(MealFit): GitHub Actions에서 테스트·빌드를 통과해야 EC2에 배포되는 파이프라인 설계"></a><a href="https://github.com/axioe/mymaplestory"><img src="assets/profile/value-mymaplestory.png" width="33%" alt="03 기획부터 운영까지 맡습니다(My Maplestory): 1인 개발로 기획, 구현, AWS EC2 배포를 거쳐 서비스를 운영"></a>
+<a href="https://github.com/axioe/Sinjo"><img src="assets/profile/value-sinjo.png" width="33%" alt="01 실행해서 확인합니다(Sinjo): 요구사항별 실행 테스트를 도입해, 실행 검증 항목을 8건에서 34건으로 늘렸습니다"></a><a href="https://github.com/axioe/MealFit"><img src="assets/profile/value-mealfit.png" width="33%" alt="02 CI/CD로 배포 전에 막습니다(MealFit): GitHub Actions에서 테스트·빌드를 통과해야 EC2에 배포되는 파이프라인 설계"></a><a href="https://github.com/axioe/mymaplestory"><img src="assets/profile/value-mymaplestory.png" width="33%" alt="03 기획부터 배포까지 맡습니다(My Maplestory): 1인 개발로 기획, 구현, AWS EC2 배포까지 진행해 서비스를 운영한 경험"></a>
 
 <img src="assets/profile/projects.png" width="100%" alt="프로젝트">
 
