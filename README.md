@@ -2,7 +2,9 @@
 
 <img src="assets/profile/hero.png" width="100%" alt="김영현 · Spring Boot 백엔드 개발자. API 구현부터 DB 설계, AWS 배포까지 경험했습니다. &quot;코드가 있다&quot;가 아니라 &quot;실행해서 동작을 확인했다&quot;까지 책임지는 서버를 만듭니다.">
 
-<img src="assets/profile/values.png" width="100%" alt="핵심 가치. 01 실행으로 검증합니다(Sinjo): JUnit5·MockMvc·Playwright로 실행 검증 요구사항을 8건에서 34건으로 확대. 02 배포 전에 막습니다(MealFit): 테스트 통과 없이는 main에 배포되지 않도록 GitHub Actions 검사 설계. 03 끝까지 책임집니다(My Maplestory): 기획부터 AWS EC2 배포까지 혼자 완주.">
+<img src="assets/profile/values-head.png" width="100%" alt="핵심 가치">
+
+<a href="https://github.com/axioe/Sinjo"><img src="assets/profile/value-sinjo.png" width="33%" alt="01 실행으로 검증합니다(Sinjo): JUnit5·MockMvc·Playwright로 실행 검증 요구사항을 8건에서 34건으로 확대"></a><a href="https://github.com/axioe/MealFit"><img src="assets/profile/value-mealfit.png" width="33%" alt="02 배포 전에 막습니다(MealFit): 테스트 통과 없이는 main에 배포되지 않도록 GitHub Actions 검사 설계"></a><a href="https://github.com/axioe/mymaplestory"><img src="assets/profile/value-mymaplestory.png" width="33%" alt="03 끝까지 책임집니다(My Maplestory): 기획부터 AWS EC2 배포까지 혼자 완주"></a>
 
 <img src="assets/profile/projects.png" width="100%" alt="프로젝트">
 
