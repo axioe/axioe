@@ -8,13 +8,13 @@
 
 <img src="assets/profile/projects.png" width="100%" alt="프로젝트">
 
-<a href="https://github.com/axioe/Sinjo"><img src="assets/profile/project-sinjo.png" width="100%" alt="Sinjo: 신조어·밈을 표준어와 문화적 맥락으로 풀어주는 AI 번역 서비스 (4인 · 팀장)"></a>
+<a href="https://github.com/axioe/Sinjo"><img src="assets/profile/project-sinjo.png" width="100%" alt="Sinjo: 신조어·밈을 표준어와 문화적 맥락으로 풀어주는 AI 번역 서비스 (4인 · 팀장) · 언어: Java · JavaScript · Python · HTML/CSS · 기술: Spring Boot · Spring Security · Spring Data JPA · Spring AI · React · Vite · FastAPI · PostgreSQL(pgvector) · Docker · GitHub Actions · AWS EC2 · JUnit5 · Playwright"></a>
 
-<a href="https://github.com/axioe/MealFit"><img src="assets/profile/project-mealfit.png" width="100%" alt="MealFit: 식단과 운동을 함께 추천·기록하는 건강 관리 서비스 (6인 · PL)"></a>
+<a href="https://github.com/axioe/MealFit"><img src="assets/profile/project-mealfit.png" width="100%" alt="MealFit: 식단과 운동을 함께 추천·기록하는 건강 관리 서비스 (6인 · PL) · 언어: Java · JavaScript · Python · SQL · HTML/CSS · 기술: Spring Boot · Spring Security · Spring Data JPA · Flyway · React · Vite · Zustand · TanStack Query · Tailwind CSS · Flask · Gemini API · MariaDB · Docker · GitHub Actions · AWS EC2"></a>
 
-<a href="https://github.com/axioe/MEALFIT_DL_LLM"><img src="assets/profile/project-mealfit-dl-llm.png" width="100%" alt="MEALFIT_DL_LLM: MealFit 심화 단계. 자체 LLM·RAG, 사진·영수증 인식, 자세 판별 (6인 · PL)"></a>
+<a href="https://github.com/axioe/MEALFIT_DL_LLM"><img src="assets/profile/project-mealfit-dl-llm.png" width="100%" alt="MEALFIT_DL_LLM: MealFit 심화 단계. 자체 LLM·RAG, 사진·영수증 인식, 자세 판별 (6인 · PL) · 언어: Java · JavaScript · Python · SQL · HTML/CSS · 기술: Spring Boot · Spring Security · Spring Data JPA · React · Zustand · Tailwind CSS · FastAPI · LangGraph · Ollama · PyTorch · TensorFlow · ONNX Runtime · PaddleOCR · MediaPipe · PostgreSQL(pgvector) · Docker · GitHub Actions · AWS EC2·RDS · Playwright"></a>
 
-<a href="https://github.com/axioe/mymaplestory"><img src="assets/profile/project-mymaplestory.png" width="100%" alt="My Maplestory: 캐릭터 정보와 보스 일정·수익을 관리하는 웹 서비스 (1인)"></a>
+<a href="https://github.com/axioe/mymaplestory"><img src="assets/profile/project-mymaplestory.png" width="100%" alt="My Maplestory: 캐릭터 정보와 보스 일정·수익을 관리하는 웹 서비스 (1인) · 언어: Java · JavaScript · SQL · HTML/CSS · 기술: Spring Boot · Spring Data JPA · React · Vite · Recharts · MySQL · Nginx · Docker Compose · AWS EC2 · 넥슨 Open API"></a>
 
 <img src="assets/profile/stack.png" width="100%" alt="기술 스택. Backend: Java, Spring Boot, Spring Security, Spring Data JPA, JWT. Database: MySQL, PostgreSQL. Infra: Docker, AWS EC2·S3, NGINX, GitHub Actions. Frontend: React, Zustand. Collaboration: Git, GitHub, Jira, Swagger UI.">
 
